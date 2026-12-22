@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+pypdf
+pandas
+openpyxl
+pytest
